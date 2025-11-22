@@ -17,6 +17,8 @@
                 "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.1.1/cores/esp32",
                 "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.1.1/variants/lolin_s2_mini",
                 "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.1.1/libraries/USB/src",
+                "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.1.1/libraries/Network/src",                
+                "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.1.1/libraries/WiFi/src",                
                 "${env:LOCALAPPDATA}/Arduino15/packages/esp32/tools/esp-x32/2405/xtensa-esp-elf/include/c++/13.2.0",
                 "${env:LOCALAPPDATA}/Arduino15/packages/esp32/tools/esp-x32/2405/xtensa-esp-elf/include/c++/13.2.0/xtensa-esp-elf/esp32s2",
                 "${env:LOCALAPPDATA}/Arduino15/packages/esp32/tools/esp-x32/2405/xtensa-esp-elf/include/c++/13.2.0/backward",
